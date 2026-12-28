@@ -18,7 +18,7 @@ const ogImage = {
   url: absoluteUrl("/og-image.png"),
   width: 1200,
   height: 630,
-  alt: "Adi — Full-Stack Developer relocating to London and open to UK roles",
+  alt: "Adi — Full-Stack Developer open to UAE / UK roles",
 };
 
 export const metadata: Metadata = {
