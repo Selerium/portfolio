@@ -240,7 +240,7 @@ export default function Hero({ changeSite }: HeroProps) {
             Thoughtful interfaces, robust systems, and the details that make a
             product feel effortless from the first frame to the last interaction.
             <span className="mt-4 block text-xs font-semibold uppercase tracking-[0.22em] text-cyan-200/85">
-              Relocating to London · Open to UK roles
+              {"Open to UAE / UK roles"}
             </span>
           </p>
 

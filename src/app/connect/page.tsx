@@ -57,7 +57,7 @@ export default function Connect() {
           data-reveal
           className="text-center text-xs font-semibold uppercase tracking-[0.22em] text-cyan-200/85"
         >
-          Relocating to London · Open to UK roles
+          {"Open to UAE / UK roles"}
         </p>
         <a
           data-reveal
